@@ -1,0 +1,90 @@
+/* Global */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0a192f;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Card */
+.container {
+    width: 450px;
+    background: #112240;
+    margin: 60px auto;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #00eaff50;
+    box-shadow: 0 0 10px rgba(0, 234, 255, 0.2);
+}
+
+/* Title */
+h1 {
+    font-size: 26px;
+    margin-bottom: 18px;
+    color: #00eaff;
+    text-shadow: 0 0 6px rgba(0, 234, 255, 0.4);
+}
+
+/* Form */
+.form-box {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    color: #9fefff;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(0, 234, 255, 0.4);
+    background: #1b2a41;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 8px rgba(0, 234, 255, 0.4);
+}
+
+/* Button */
+.btn {
+    margin-top: 15px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    background: #00eaff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #001b2e;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #01c4db;
+    box-shadow: 0 0 12px rgba(0, 234, 255, 0.6);
+}
+
+/* Result */
+.result-box {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(0,234,255,0.12);
+    border: 1px solid rgba(0,234,255,0.3);
+    border-radius: 8px;
+    color: #fff;
+    text-shadow: 0 0 4px rgba(0,234,255,0.5);
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Revenue Prediction</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>Revenue Prediction Model</h1>
+
+        <form action="/predict" method="POST" class="form-box">
+            
+            <!-- Number of Customers -->
+            <label>Number of Customers:</label>
+            <input type="number" name="Number_of_Customers" placeholder="Enter Number of Customers" required>
+
+            <!-- Menu Price -->
+            <label>Menu Price:</label>
+            <input type="number" name="Menu_Price" placeholder="Enter Menu Price" required>
+
+            <!-- Marketing Spend -->
+            <label>Marketing Spend:</label>
+            <input type="number" name="Marketing_Spend" placeholder="Enter Marketing Spend" required>
+
+            <!-- Cuisine Type - Dropdown Added -->
+            <label>Cuisine Type:</label>
+            <select name="Cuisine_Type" required>
+                <option value="">Select Cuisine Type</option>
+                <option value="Italian">Italian</option>
+                <option value="Desi">Desi</option>
+                <option value="Korean">Korean</option>
+                <option value="Mexican">Mexican</option>
+                <option value="American">American</option>
+                <option value="Japanese">Japanese</option>
+            </select>
+
+            <!-- Average Customer Spending -->
+            <label>Average Customer Spending:</label>
+            <input type="number" name="Average_Customer_Spending" placeholder="Enter Average Customer Spending" required>
+
+            <!-- Promotions -->
+            <label>Promotions:</label>
+            <input type="number" name="Promotions" placeholder="Enter Promotions Count" required>
+
+            <!-- Reviews -->
+            <label>Reviews:</label>
+            <input type="number" name="Reviews" placeholder="Enter Reviews" required>
+
+            <button type="submit" class="btn">Predict Revenue</button>
+        </form>
+
+        {% if prediction is not none %}
+        <div class="result-box">
+            <h2>Predicted Revenue: {{ prediction }}</h2>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>
